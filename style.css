@@ -1,0 +1,439 @@
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    color: #ffffff;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+header {
+    width: 100%;
+    background-color: #111111;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #c9a227;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c9a227;
+}
+
+.nav-button,
+.primary-button {
+    background-color: #c9a227;
+    color: #111111;
+    padding: 12px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background-color: #ffffff;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("images/barber.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #c9a227;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #c9a227;
+}
+
+.hero-description {
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+    max-width: 500px;
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+section:not(.hero) {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #c9a227;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #080808;
+    padding: 25px;
+    text-align: center;
+    color: #999999;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background: #151515;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.about h2,
+.services h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.about h2 span,
+.services h2 span {
+    color: #c9a227;
+}
+
+.about-content p:not(.subtitle) {
+    color: #cccccc;
+    line-height: 1.8;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+
+/* SERVICES SECTION */
+
+.services {
+    background: #0c0c0c;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.service-card {
+    border: 1px solid #c9a227;
+    padding: 35px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    background: #1c1c1c;
+}
+
+.service-card h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #aaaaaa;
+    line-height: 1.6;
+}
+
+.service-card h4 {
+    color: #c9a227;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+
+/* RESPONSIVE SERVICES */
+
+@media (max-width: 768px) {
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================
+   GALLERY SECTION
+========================= */
+
+.gallery {
+    background-color: #151515;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 40px;
+}
+
+.gallery h2 span {
+    color: #c9a227;
+}
+
+.gallery-description {
+    color: #aaaaaa;
+    margin-bottom: 40px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.gallery-item {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.9));
+}
+
+.gallery-overlay h3 {
+    color: #c9a227;
+    font-size: 23px;
+}
+
+
+/* RESPONSIVE GALLERY */
+
+@media (max-width: 600px) {
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 250px;
+    }
+
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact {
+    background-color: #111111;
+}
+
+.contact h2 {
+    font-size: 40px;
+}
+
+.contact h2 span {
+    color: #c9a227;
+}
+
+.contact-description {
+    color: #aaaaaa;
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+    text-align: left;
+}
+
+.contact-info {
+    background: #1a1a1a;
+    padding: 30px;
+    border-left: 3px solid #c9a227;
+    border-radius: 8px;
+}
+
+.contact-info h3 {
+    color: #c9a227;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    color: #cccccc;
+    margin-bottom: 22px;
+    line-height: 1.6;
+}
+
+.appointment-form {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    background: #292929;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #c9a227;
+}
+
+.appointment-form button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* RESPONSIVE CONTACT */
+
+@media (max-width: 768px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+}

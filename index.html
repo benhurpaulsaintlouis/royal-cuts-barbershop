@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Royal Cuts Barbershop - Professional haircuts and grooming services.">
+    <title>Royal Cuts | Premium Barbershop</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">ROYAL<span>CUTS</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Book Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="subtitle">WELCOME TO ROYAL CUTS</p>
+
+                <h1>YOUR STYLE.<br>YOUR <span>IDENTITY.</span></h1>
+
+                <p class="hero-description">
+                    Experience premium grooming and professional haircuts.
+                    Your style deserves the royal treatment.
+                </p>
+
+                <a href="#contact" class="primary-button">
+                    Book an Appointment
+                </a>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about">
+
+          <div class="about-content">
+              <p class="subtitle">WHO WE ARE</p>
+
+              <h2>About <span>Us</span></h2>
+
+              <p> At Royal Cuts, we believe that a great haircut
+                  is more than just a style. It's a statement.
+
+                  Our professional barbers are dedicated to
+                  delivering exceptional grooming experiences.
+              </p>
+
+              <a href="#contact" class="primary-button">Learn More</a>
+           </div>
+
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="services">
+
+            <p class="subtitle">WHAT WE OFFER</p>
+
+            <h2>Our <span>Services</span></h2>
+
+            <div class="service-container">
+
+               <div class="service-card">
+                   <h3>Haircut</h3>
+                   <p>Professional haircut and styling.</p>
+                   <h4>$20</h4>
+               </div>
+
+               <div class="service-card">
+                   <h3>Beard Trim</h3>
+                   <p>Perfect beard shaping and trimming.</p>
+                   <h4>$15</h4>
+               </div>
+
+               <div class="service-card">
+                   <h3>Classic Shave</h3>
+                   <p>Clean and comfortable shaving.</p>
+                   <h4>$15</h4>
+               </div>
+
+               <div class="service-card">
+                  <h3>Hair Care</h3>
+                  <p>Premium hair treatment and care.</p>
+                  <h4>$25</h4>
+               </div>
+
+            </div>
+
+        </section>
+
+        <!-- GALLERY SECTION -->
+
+        <section id="gallery" class="gallery">
+
+            <p class="subtitle">OUR BEST WORK</p>
+
+            <h2>Our <span>Gallery</span></h2>
+
+            <p class="gallery-description">
+              Discover our latest styles and professional haircuts.
+            </p>
+
+            <div class="gallery-container">
+
+                <div class="gallery-item">
+                    <img src="images/gallery-1.jpg" alt="Fresh fade haircut">
+                    <div class="gallery-overlay">
+                       <h3>Fresh Fade</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/gallery-2.jpg" alt="Professional beard trim">
+                    <div class="gallery-overlay">
+                        <h3>Beard Style</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/gallery-3.jpg" alt="Modern haircut">
+                    <div class="gallery-overlay">
+                       <h3>Modern Cut</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/gallery-4.jpg" alt="Premium grooming">
+                    <div class="gallery-overlay">
+                       <h3>Premium Style</h3>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+                    
+        <!-- CONTACT SECTION -->
+
+        <section id="contact" class="contact">
+
+            <p class="subtitle">GET IN TOUCH</p>
+
+            <h2>Book Your <span>Appointment</span></h2>
+
+            <p class="contact-description">
+              Ready for a fresh look? Book your appointment today.
+            </p>
+
+            <div class="contact-container">
+
+                <div class="contact-info">
+
+                    <h3>Visit Royal Cuts</h3>
+
+                    <p>📍 Address: Les cayes</p>
+                    <p>📞 Phone: +509 40040880</p>
+                    <p>✉️ Email: benhupaulsaintlouis4@gmail.com</p>
+                    <p>🕒 Opening Hours: Mon - Sat, 9AM - 8PM</p>
+
+                </div>
+
+                <form class="appointment-form">
+
+                   <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                    placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                    placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"
+                    placeholder="Enter your phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Choose Service</label>
+                    <select id="service" required>
+                        <option value="">Select a service</option>
+                        <option>Haircut</option>
+                        <option>Beard Trim</option>
+                        <option>Classic Shave</option>
+                        <option>Hair Care</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Appointment Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Additional Message</label>
+                    <textarea id="message"
+                    placeholder="Your message..."
+                    rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Book Appointment
+                </button>
+
+            </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Royal Cuts Barbershop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
